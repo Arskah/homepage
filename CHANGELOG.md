@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.2](https://github.com/Arskah/homepage/compare/v1.4.1...v1.4.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update astro monorepo ([#1294](https://github.com/Arskah/homepage/issues/1294)) ([3ecd16a](https://github.com/Arskah/homepage/commit/3ecd16a8fc628cb7c1d716e535eac86a2e58a53f))
+* **deps:** update dependency sharp to v0.35.6 ([#1304](https://github.com/Arskah/homepage/issues/1304)) ([e99b0f7](https://github.com/Arskah/homepage/commit/e99b0f76aa673eab4f23941311765456e4ce034a))
+
 ## [1.4.1](https://github.com/Arskah/homepage/compare/v1.4.0...v1.4.1) (2026-11-18)
 
 
