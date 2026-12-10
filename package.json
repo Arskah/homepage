@@ -45,7 +45,7 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "eslint": "10.16.0",
     "eslint-plugin-astro": "3.2.3",
     "eslint-plugin-jsdoc": "65.6.0",
@@ -65,7 +65,7 @@
     "prettier-plugin-packagejson": "3.1.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0",
+    "typescript-eslint": "8.75.0",
     "unplugin-stylex": "0.6.3"
   },
   "packageManager": "pnpm@12.24.0+sha512.5f90f50a48aa40f01dc43bd3acb528922fd899d3b909015fdb23af73bb31c578f29ceb29be9a4d6f0146adb34206aac332796043cc5024b815ef76288cbac767"
