@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.3](https://github.com/Arskah/homepage/compare/v1.4.2...v1.4.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update astro monorepo ([#1315](https://github.com/Arskah/homepage/issues/1315)) ([7beb3f9](https://github.com/Arskah/homepage/commit/7beb3f978d02df27d2c2d609728354aa38bfe997))
+* **deps:** update dependency @fontsource/ibm-plex-mono to v5.3.2 ([#1319](https://github.com/Arskah/homepage/issues/1319)) ([21cfc69](https://github.com/Arskah/homepage/commit/21cfc6918efb6a4e54f26534407644a9f263f6d5))
+
 ## [1.4.2](https://github.com/Arskah/homepage/compare/v1.4.1...v1.4.2) (2026-12-01)
 
 
